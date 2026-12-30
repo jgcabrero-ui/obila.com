@@ -1,232 +1,232 @@
 {
- "updated": "2026-12-14T13:46:58Z",
+ "updated": "2026-12-30T23:26:56Z",
  "FEB": {
   "us": "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
   "t": [
    [
     1,
     "TEKNEI BIZKAIA ZORNOTZA",
-    10,
-    9,
+    12,
+    11,
     1,
-    909,
-    723
+    1113,
+    845
    ],
    [
     2,
     "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    10,
-    8,
-    2,
-    807,
-    716
+    12,
+    9,
+    3,
+    969,
+    862
    ],
    [
     3,
-    "DE MORRO FINO CANTBASKET04",
-    10,
-    8,
-    2,
-    901,
-    847
-   ],
-   [
-    4,
     "IRUKI TAKE",
-    10,
-    7,
+    12,
+    9,
     3,
-    815,
-    739
+    981,
+    882
+   ],
+   [
+    4,
+    "DE MORRO FINO CANTBASKET04",
+    12,
+    8,
+    4,
+    1079,
+    1048
    ],
    [
     5,
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    10,
-    6,
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    12,
+    8,
     4,
-    802,
-    767
+    1025,
+    1005
    ],
    [
     6,
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    10,
+    "ULACIA ZKE",
+    12,
     6,
-    4,
-    829,
-    840
+    6,
+    1010,
+    956
    ],
    [
     7,
-    "ULACIA ZKE",
-    10,
-    5,
-    5,
-    850,
-    799
+    "SAN PRUDENCIO",
+    12,
+    6,
+    6,
+    913,
+    931
    ],
    [
     8,
-    "SAN PRUDENCIO",
-    10,
-    4,
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    12,
     6,
-    730,
-    770
+    6,
+    926,
+    968
    ],
    [
     9,
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    10,
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    12,
     4,
-    6,
-    825,
-    924
+    8,
+    912,
+    977
    ],
    [
     10,
-    "TABIRAKO BAQUE",
-    10,
-    3,
-    7,
-    714,
-    749
+    "BALONCESTO LA FLECHA",
+    12,
+    4,
+    8,
+    982,
+    1066
    ],
    [
     11,
     "LISDATA BEZANA",
-    10,
-    3,
-    7,
-    804,
-    863
+    12,
+    4,
+    8,
+    926,
+    1012
    ],
    [
     12,
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    10,
-    3,
-    7,
-    753,
-    822
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    12,
+    4,
+    8,
+    966,
+    1080
    ],
    [
     13,
-    "BALONCESTO LA FLECHA",
-    10,
+    "TABIRAKO BAQUE",
+    12,
     3,
-    7,
-    812,
-    888
+    9,
+    844,
+    915
    ],
    [
     14,
     "MEGACALZADO ARDOI",
+    12,
+    2,
     10,
-    1,
-    9,
-    680,
-    784
+    827,
+    926
    ]
   ],
   "j1": [
    [
-    "BALONCESTO LA FLECHA",
-    "TABIRAKO BAQUE",
-    "88-71",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536724"
-   ],
-   [
-    "ULACIA ZKE",
-    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
-    "94-70",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536725"
-   ],
-   [
-    "IRUKI TAKE",
-    "LISDATA BEZANA",
-    "78-62",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536726"
-   ],
-   [
-    "MEGACALZADO ARDOI",
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "77-78",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536727"
-   ],
-   [
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "SAN PRUDENCIO",
-    "71-73",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536728"
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "118-60",
+    "19/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536744"
    ],
    [
     "DE MORRO FINO CANTBASKET04",
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    "85-67",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536729"
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "93-109",
+    "19/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536742"
+   ],
+   [
+    "TABIRAKO BAQUE",
+    "ULACIA ZKE",
+    "68-80",
+    "19/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536738"
+   ],
+   [
+    "MEGACALZADO ARDOI",
+    "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    "88-79",
+    "19/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536740"
    ],
    [
     "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "69-81",
-    "06/12",
-    "https://www.feb.es/competiciones/Partido.aspx?p=2536730"
+    "SAN PRUDENCIO",
+    "76-91",
+    "19/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536743"
+   ],
+   [
+    "IRUKI TAKE",
+    "BALONCESTO LA FLECHA",
+    "98-81",
+    "20/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536739"
+   ],
+   [
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "LISDATA BEZANA",
+    "90-59",
+    "20/12",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536741"
    ]
   ],
   "j2": [
    [
-    "TABIRAKO BAQUE",
-    "TEKNEI BIZKAIA ZORNOTZA",
-    "12/12 · 19:00",
-    ""
-   ],
-   [
-    "RESTAURANTE LOS ARCOS CB SOLARES",
-    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
-    "13/12 · 18:00",
-    ""
-   ],
-   [
     "SAN PRUDENCIO",
-    "DE MORRO FINO CANTBASKET04",
-    "12/12 · 19:00",
-    ""
-   ],
-   [
-    "ELABORADOS NATURALES VALLE DE EGÜÉS",
-    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
-    "12/12 · 20:00",
-    ""
+    "TEKNEI BIZKAIA ZORNOTZA",
+    "09/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536746"
    ],
    [
     "LISDATA BEZANA",
-    "MEGACALZADO ARDOI",
-    "12/12 · 19:00",
-    ""
+    "DE MORRO FINO CANTBASKET04",
+    "09/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536748"
    ],
    [
     "HOTEL 4POSTES - ÁVILA AUTÉNTICA - EL BULEVAR",
+    "CONSTRUCCIONES GONZALO CRESPO PAS PIÉLAGOS",
+    "09/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536749"
+   ],
+   [
+    "ELABORADOS NATURALES VALLE DE EGÜÉS",
+    "UNIVERSIDAD DEUSTO LOIOLA INDAUTXU",
+    "09/01 · 20:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536747"
+   ],
+   [
+    "RESTAURANTE LOS ARCOS CB SOLARES",
+    "TABIRAKO BAQUE",
+    "10/01 · 18:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536745"
+   ],
+   [
+    "ULACIA ZKE",
     "IRUKI TAKE",
-    "12/12 · 19:00",
-    ""
+    "10/01 · 18:30",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536751"
    ],
    [
     "BALONCESTO LA FLECHA",
-    "ULACIA ZKE",
-    "13/12 · 19:00",
-    ""
+    "MEGACALZADO ARDOI",
+    "10/01 · 19:00",
+    "https://www.feb.es/competiciones/Partido.aspx?p=2536750"
    ]
   ],
-  "round": 11,
-  "r1": 10
+  "round": 13,
+  "r1": 12
  },
  "STAT": {
   "senior-m-1": {
@@ -488,8 +488,8 @@
      "t": "18:00",
      "h": "CB Villa de Laguna",
      "a": "CB Fisiovitalia 1906",
-     "hs": "",
-     "as": "",
+     "hs": 50,
+     "as": 26,
      "c": "Copa"
     },
     {
@@ -498,8 +498,8 @@
      "t": "18:30",
      "h": "Lourdes B",
      "a": "U.D Santovenia",
-     "hs": "",
-     "as": "",
+     "hs": 72,
+     "as": 27,
      "c": "Copa"
     },
     {
@@ -508,6 +508,36 @@
      "t": "18:30",
      "h": "Jesuitas San Jose",
      "a": "Lebronto-Muñochas Óbila",
+     "hs": 53,
+     "as": 59,
+     "c": "Copa"
+    },
+    {
+     "j": 4,
+     "d": "2027-01-17",
+     "t": "10:00",
+     "h": "U.D Santovenia",
+     "a": "CB Villa de Laguna",
+     "hs": "",
+     "as": "",
+     "c": "Copa"
+    },
+    {
+     "j": 4,
+     "d": "2027-01-17",
+     "t": "16:00",
+     "h": "Agrocesa C.B. Aldeamayor",
+     "a": "Jesuitas San Jose",
+     "hs": "",
+     "as": "",
+     "c": "Copa"
+    },
+    {
+     "j": 4,
+     "d": "2027-01-17",
+     "t": "18:30",
+     "h": "Lebronto-Muñochas Óbila",
+     "a": "Lourdes B",
      "hs": "",
      "as": "",
      "c": "Copa"
@@ -740,8 +770,8 @@
      "t": "11:30",
      "h": "Eufón Cuéllar",
      "a": "CB Cantimpalos",
-     "hs": "",
-     "as": ""
+     "hs": 69,
+     "as": 37
     },
     {
      "j": 7,
@@ -749,8 +779,8 @@
      "t": "17:00",
      "h": "Claret SAT Veladiez",
      "a": "Grupo Leonsa-Pizzería Amalfi - Óbila",
-     "hs": "",
-     "as": ""
+     "hs": 71,
+     "as": 49
     },
     {
      "j": 7,
@@ -758,12 +788,12 @@
      "t": "19:00",
      "h": "Claret Huevos Fausto",
      "a": "Villegas Gamifer Saltamontes Valverde",
-     "hs": "",
-     "as": ""
+     "hs": 53,
+     "as": 41
     },
     {
      "j": 7,
-     "d": "2026-12-20",
+     "d": "2027-01-10",
      "t": "20:00",
      "h": "CD Base",
      "a": "Jabalines Reserva de la Biosfera",
@@ -781,10 +811,10 @@
     },
     {
      "j": 8,
-     "d": "2027-01-17",
-     "t": "",
-     "h": "Claret SAT Veladiez",
-     "a": "Jabalines Reserva de la Biosfera",
+     "d": "2027-01-16",
+     "t": "19:15",
+     "h": "CD Base",
+     "a": "Óptica Luxot CBS",
      "hs": "",
      "as": ""
     },
@@ -800,9 +830,9 @@
     {
      "j": 8,
      "d": "2027-01-17",
-     "t": "19:15",
-     "h": "CD Base",
-     "a": "Óptica Luxot CBS",
+     "t": "19:00",
+     "h": "Claret SAT Veladiez",
+     "a": "Jabalines Reserva de la Biosfera",
      "hs": "",
      "as": ""
     },
@@ -1568,7 +1598,7 @@
     {
      "j": 8,
      "d": "2027-01-17",
-     "t": "16:00",
+     "t": "16:30",
      "h": "Proconsi SDP",
      "a": "ULE 6,25",
      "hs": "",
@@ -2288,26 +2318,17 @@
      "t": "20:00",
      "h": "Baloncesto La Flecha",
      "a": "Jesuitas San Jose B",
-     "hs": "",
-     "as": ""
+     "hs": 106,
+     "as": 66
     },
     {
      "j": 10,
-     "d": "2026-12-19",
-     "t": "17:00",
+     "d": "2026-12-20",
+     "t": "12:30",
      "h": "CB Palencia Ural Audi",
      "a": "CB Palencia Cadete B",
-     "hs": "",
-     "as": ""
-    },
-    {
-     "j": 10,
-     "d": "2026-12-19",
-     "t": "18:00",
-     "h": "CD Base Rojo",
-     "a": "Cavidel CBC Valladolid B",
-     "hs": "",
-     "as": ""
+     "hs": 69,
+     "as": 18
     },
     {
      "j": 10,
@@ -2315,8 +2336,26 @@
      "t": "16:30",
      "h": "Jesuitas San Jose A",
      "a": "Filipenses",
-     "hs": "",
-     "as": ""
+     "hs": 94,
+     "as": 66
+    },
+    {
+     "j": 10,
+     "d": "2026-12-20",
+     "t": "16:30",
+     "h": "Las Contiendas Zaratán Basket 012",
+     "a": "Óbila Cadete Masculino A",
+     "hs": 51,
+     "as": 82
+    },
+    {
+     "j": 10,
+     "d": "2026-12-20",
+     "t": "18:00",
+     "h": "CD Base Rojo",
+     "a": "Cavidel CBC Valladolid B",
+     "hs": 68,
+     "as": 60
     },
     {
      "j": 10,
@@ -2324,15 +2363,15 @@
      "t": "18:00",
      "h": "CD Base Blanco",
      "a": "Adarsa Maristas 12",
-     "hs": "",
-     "as": ""
+     "hs": 70,
+     "as": 50
     },
     {
-     "j": 10,
-     "d": "2026-12-20",
+     "j": 11,
+     "d": "2027-01-09",
      "t": "18:00",
-     "h": "Las Contiendas Zaratán Basket 012",
-     "a": "Óbila Cadete Masculino A",
+     "h": "Filipenses",
+     "a": "CD Base Blanco",
      "hs": "",
      "as": ""
     },
@@ -2357,15 +2396,6 @@
     {
      "j": 11,
      "d": "2027-01-10",
-     "t": "12:00",
-     "h": "Adarsa Maristas 12",
-     "a": "CB Palencia Ural Audi",
-     "hs": "",
-     "as": ""
-    },
-    {
-     "j": 11,
-     "d": "2027-01-10",
      "t": "12:30",
      "h": "CB Palencia Cadete B",
      "a": "Las Contiendas Zaratán Basket 012",
@@ -2375,9 +2405,9 @@
     {
      "j": 11,
      "d": "2027-01-10",
-     "t": "18:00",
-     "h": "Jesuitas San Jose B",
-     "a": "CD Base Rojo",
+     "t": "16:30",
+     "h": "Adarsa Maristas 12",
+     "a": "CB Palencia Ural Audi",
      "hs": "",
      "as": ""
     },
@@ -2385,8 +2415,8 @@
      "j": 11,
      "d": "2027-01-10",
      "t": "18:00",
-     "h": "Filipenses",
-     "a": "CD Base Blanco",
+     "h": "Jesuitas San Jose B",
+     "a": "CD Base Rojo",
      "hs": "",
      "as": ""
     },
@@ -3401,8 +3431,8 @@
      "t": "16:00",
      "h": "Jesuitas San Jose Infantil B",
      "a": "Filipenses",
-     "hs": "",
-     "as": ""
+     "hs": 51,
+     "as": 93
     },
     {
      "j": 10,
@@ -3410,17 +3440,17 @@
      "t": "16:30",
      "h": "Body Brite Sarabris",
      "a": "Óbila Infantil Masculino A",
-     "hs": "",
-     "as": ""
+     "hs": 49,
+     "as": 96
     },
     {
      "j": 10,
-     "d": "2026-12-19",
-     "t": "19:00",
+     "d": "2026-12-20",
+     "t": "10:30",
      "h": "CB Palencia Ural Audi",
      "a": "CB Palencia Infantil B",
-     "hs": "",
-     "as": ""
+     "hs": 56,
+     "as": 31
     },
     {
      "j": 10,
@@ -3428,8 +3458,8 @@
      "t": "16:00",
      "h": "CD Base Gasóleos Martín",
      "a": "Cavidel CBC Valladolid B",
-     "hs": "",
-     "as": ""
+     "hs": 66,
+     "as": 84
     },
     {
      "j": 10,
@@ -3437,24 +3467,24 @@
      "t": "16:00",
      "h": "Baloncesto La Flecha",
      "a": "Apostolado San Agustín El Hueco",
-     "hs": "",
-     "as": ""
+     "hs": 45,
+     "as": 79
     },
     {
      "j": 11,
-     "d": "2027-01-10",
-     "t": "10:00",
-     "h": "Adarsa Maristas 14",
-     "a": "CB Palencia Ural Audi",
-     "hs": "",
-     "as": ""
-    },
-    {
-     "j": 11,
-     "d": "2027-01-10",
-     "t": "10:15",
+     "d": "2027-01-09",
+     "t": "16:30",
      "h": "Apostolado San Agustín El Hueco",
      "a": "CD Base Gasóleos Martín",
+     "hs": "",
+     "as": ""
+    },
+    {
+     "j": 11,
+     "d": "2027-01-09",
+     "t": "18:00",
+     "h": "Adarsa Maristas 14",
+     "a": "CB Palencia Ural Audi",
      "hs": "",
      "as": ""
     },
@@ -4478,8 +4508,8 @@
      "t": "16:30",
      "h": "Óbila Infantil Femenino",
      "a": "San Isidro Pucela Basket",
-     "hs": "",
-     "as": ""
+     "hs": 33,
+     "as": 73
     },
     {
      "j": 10,
@@ -4487,8 +4517,8 @@
      "t": "17:00",
      "h": "Xoborg Meins Avenida",
      "a": "VIPS CBSM 2014",
-     "hs": "",
-     "as": ""
+     "hs": 72,
+     "as": 39
     },
     {
      "j": 10,
@@ -4496,8 +4526,8 @@
      "t": "10:00",
      "h": "Claret de Pablos Correduría de Seguros",
      "a": "San Agustín A Worldwide",
-     "hs": "",
-     "as": ""
+     "hs": 10,
+     "as": 62
     },
     {
      "j": 10,
@@ -4505,8 +4535,8 @@
      "t": "10:30",
      "h": "San Isidro Pucela Basket B3",
      "a": "Jesuitas San Jose Infantil B",
-     "hs": "",
-     "as": ""
+     "hs": 54,
+     "as": 48
     },
     {
      "j": 10,
@@ -4514,8 +4544,8 @@
      "t": "11:00",
      "h": "Mesón El Zurguén CB Carbajosa Carbasket",
      "a": "Arelsa-Cabrerizos",
-     "hs": "",
-     "as": ""
+     "hs": 53,
+     "as": 77
     },
     {
      "j": 10,
@@ -4523,8 +4553,8 @@
      "t": "16:30",
      "h": "El Pilar",
      "a": "CD Base Gasóleos Martín",
-     "hs": "",
-     "as": ""
+     "hs": 52,
+     "as": 71
     },
     {
      "j": 11,
@@ -4547,25 +4577,7 @@
     {
      "j": 11,
      "d": "2027-01-09",
-     "t": "18:00",
-     "h": "San Isidro Pucela Basket",
-     "a": "Claret de Pablos Correduría de Seguros",
-     "hs": "",
-     "as": ""
-    },
-    {
-     "j": 11,
-     "d": "2027-01-09",
-     "t": "20:00",
-     "h": "Jesuitas San Jose Infantil B",
-     "a": "Mesón El Zurguén CB Carbajosa Carbasket",
-     "hs": "",
-     "as": ""
-    },
-    {
-     "j": 11,
-     "d": "2027-01-10",
-     "t": "10:00",
+     "t": "16:00",
      "h": "Arelsa-Cabrerizos",
      "a": "Óbila Infantil Femenino",
      "hs": "",
@@ -4574,7 +4586,25 @@
     {
      "j": 11,
      "d": "2027-01-10",
-     "t": "10:15",
+     "t": "12:30",
+     "h": "San Isidro Pucela Basket",
+     "a": "Claret de Pablos Correduría de Seguros",
+     "hs": "",
+     "as": ""
+    },
+    {
+     "j": 11,
+     "d": "2027-01-10",
+     "t": "16:00",
+     "h": "Jesuitas San Jose Infantil B",
+     "a": "Mesón El Zurguén CB Carbajosa Carbasket",
+     "hs": "",
+     "as": ""
+    },
+    {
+     "j": 11,
+     "d": "2027-01-10",
+     "t": "18:30",
      "h": "San Agustín A Worldwide",
      "a": "Xoborg Meins Avenida",
      "hs": "",
@@ -5357,8 +5387,8 @@
      "t": "12:00",
      "h": "Claret Globales Informatica",
      "a": "CD Base Blanco",
-     "hs": "",
-     "as": ""
+     "hs": 25,
+     "as": 31
     },
     {
      "j": 7,
@@ -5366,8 +5396,8 @@
      "t": "16:00",
      "h": "CD Base Rojo",
      "a": "Cocinas MyC Spordeporte",
-     "hs": "",
-     "as": ""
+     "hs": 68,
+     "as": 26
     },
     {
      "j": 8,
@@ -5390,7 +5420,7 @@
     {
      "j": 8,
      "d": "2027-01-30",
-     "t": "",
+     "t": "10:00",
      "h": "Claret Globales Informatica",
      "a": "Óbila Junior-Cadete Masculino Provincial",
      "hs": "",
@@ -5786,8 +5816,8 @@
      "t": "11:15",
      "h": "CD Base Blanco",
      "a": "Jabalinas Reserva de la Biosfera",
-     "hs": "",
-     "as": ""
+     "hs": 71,
+     "as": 23
     },
     {
      "j": 7,
@@ -5795,8 +5825,8 @@
      "t": "12:00",
      "h": "Óbila Junior-Cadete Femenino Provincial",
      "a": "Claret",
-     "hs": "",
-     "as": ""
+     "hs": 48,
+     "as": 16
     },
     {
      "j": 7,
@@ -5804,8 +5834,8 @@
      "t": "12:30",
      "h": "Grupo Gali - Spordeporte",
      "a": "CD Base Rojo",
-     "hs": "",
-     "as": ""
+     "hs": 27,
+     "as": 38
     },
     {
      "j": 7,
@@ -5813,8 +5843,8 @@
      "t": "12:30",
      "h": "Eufón Cuéllar",
      "a": "La Lastrilla",
-     "hs": "",
-     "as": ""
+     "hs": 52,
+     "as": 33
     }
    ]
   },
@@ -6104,8 +6134,8 @@
      "t": "10:00",
      "h": "Eufón Cuéllar Masculino",
      "a": "Independiente Rojo",
-     "hs": "",
-     "as": ""
+     "hs": 16,
+     "as": 65
     },
     {
      "j": 6,
@@ -6113,8 +6143,8 @@
      "t": "10:30",
      "h": "Óbila Mini Mixto Blanco",
      "a": "CD Base Rojo",
-     "hs": "",
-     "as": ""
+     "hs": 11,
+     "as": 61
     },
     {
      "j": 6,
@@ -6122,8 +6152,8 @@
      "t": "10:00",
      "h": "Eufón Cuéllar Femenino",
      "a": "Colmenares Leones",
-     "hs": "",
-     "as": ""
+     "hs": 45,
+     "as": 41
     },
     {
      "j": 7,
@@ -6299,8 +6329,8 @@
      "t": "10:00",
      "h": "Eufón Cuéllar Masculino",
      "a": "Independiente Rojo",
-     "hs": "",
-     "as": ""
+     "hs": 16,
+     "as": 65
     },
     {
      "j": 6,
@@ -6308,8 +6338,8 @@
      "t": "10:30",
      "h": "Óbila Mini Mixto Blanco",
      "a": "CD Base Rojo",
-     "hs": "",
-     "as": ""
+     "hs": 11,
+     "as": 61
     },
     {
      "j": 6,
@@ -6317,8 +6347,8 @@
      "t": "10:00",
      "h": "Eufón Cuéllar Femenino",
      "a": "Colmenares Leones",
-     "hs": "",
-     "as": ""
+     "hs": 45,
+     "as": 41
     },
     {
      "j": 7,
@@ -6405,8 +6435,219 @@
    "manual": true
   }
  ],
- "news_auto": [],
- "feb_updated": "2026-12-11T11:05:20Z",
- "cantera_updated": "2026-12-14T13:46:58Z",
+ "news_auto": [
+  {
+   "date": "2026-12-23",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOSExiSVpWalZ2X1lUcjRoWVJCY0dzZGVNWUhvMzhjSzZ6YXFrQkN5dWdQYkhGZXpaN0ZVNHpxMEptVDQxQ0RnZmI1RHJULWRaNkVVWnBiSWtDMXBneVJjWUVNa3hrRFVKVkIzY2Z3?oc=5",
+   "title": "Club Soria Baloncesto",
+   "body": ""
+  },
+  {
+   "date": "2026-12-19",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0JwSmhDOFdmbHlzcHhnanZ0MFhSYTVVZE9xb0hTbk1lMnFvLUFYa21WMXFaSUJjX3BqYzRYd1drQlJMS1VxRWtDR0pTMXo0ZGREVlBncVZBcmlsTmQxVXBOMzM3dFRYeVk1dmRIQWl6Q0tMeVRMTU82Qk56d3VzN0VFZ25ITHhQWU5sRmtYRTBHQmdQRWpnNlotV21kRDl4ak1kWDlQMl96eEFQaWRHNVpsUFIzajJSTVNZYlBNbDNjS3Zjd2NSZHY4VUZ1eWNWdDBvazBiTQ?oc=5",
+   "title": "El Óbila cierra 2026 en Navarra con una misión: ganar al colista Megacalzado Ardoi para salir de la zona de descenso",
+   "body": ""
+  },
+  {
+   "date": "2026-12-14",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclQ1cUhEcUluOWpqVHBJZ1g3aFI0dlVoekNreUxCUDBfMFpXQkwtQUhkeEdmTFJmNGk5NmlDeC1HMzMwcTN0S0ZZbWcxUDBzTXpWWHdBYmRCVEp5UVhyXzA2NVFaSXRKOGdRTlEzYXNBbFhhSnFXMEgydGJlbmxtVERPMW9hU1RoNWJCd0ZaQUR4UEphUnhOYzdDZk8wcXFhSkVwZEpKQ3hneEdVRU9SQ2h1ZkVOWm9SZmh0TGpYZnA?oc=5",
+   "title": "El Hotel 4Postes cae a puestos de descenso",
+   "body": ""
+  },
+  {
+   "date": "2026-12-13",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2Nta0liNndrYmFyR1FyWHNBR2REOExVendiQUVIOUttMmNYWFBucE1RZ245eDBmZS0zaG9ORkctWHRiX2VzcmZPQndyWk1WZEF6ams3ZWJmVGxrMUR5Y1p1TDU5eGpfV0dNN1ZhQkNkWmhpOFh3UVpPanhnbS10dHc0cDRpelQ0VldERTlyd0duQmxqaTYwNHFyN052T2c1Q0E0bFZQb19CYWpLTnloZG1aTklnM29HQV80a3lPS3NnQQ?oc=5",
+   "title": "El Óbila roza la gesta pero se le escapa el triunfo en un final de infarto ante el Iruki Take (62-68)",
+   "body": ""
+  },
+  {
+   "date": "2026-12-12",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXM3MlhBUzNtZkJ0bVpsMFFla0hSRTNNR1BZLVlTME9mOV9xOXJFYXB1bms1Z3l1TDRWSGlDU2M2eEhJLUpyZV8tSlNWX2JfekdmVWdBR2d0Z2FjbFpMWnRqMU9GYzRITVN1aTBXYll4TnlKc2RZV3dKOXBQbUV6TDd2UkN3NnZRemthTGlkREt4S1VGY0dZTW5Yazl4Y1RZaU1JVExxZWV0eExoM2wxQnptOXVGMDJ0OWkyZQ?oc=5",
+   "title": "El Hotel 4Postes se queda con las ganas ante el Iruki Take",
+   "body": ""
+  },
+  {
+   "date": "2026-12-11",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWZWYmxFX1VLdTV6SmdZY1N5bVpDUndGWG9wVGFFRGp0czNpbGcxbWhLVVdUUFowWFd5NnJKWlY4U3lpSkRIaHRST0xIUXNVNG5ScFJqQUhmcWxNQzdTaEZEWWZSNmg5S2tXZ0hCcG90aG1yUnhUSXg3UFNOS2pwLThBT2NOTEY3QkViVFFHbDNtblZOSFZCU2VXa21RVmxOdENBUXU0c3dieVN1ZzV6ZzFwQ3liVzJ3dXc?oc=5",
+   "title": "El Hotel 4Postes quiere un buen final",
+   "body": ""
+  },
+  {
+   "date": "2026-12-11",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazRuX0NacVNnZTh0cUp5ZVhURXBUc2ZoR0Y4Q1oyR3RDOGhhREJYd3otaWQzZTZEekNsczFsWlZpcG1vR0twNUNpNDFJTklvamlLTHhpZHlYRnEzV0VHdEVLV1NrY0lvUTFDLUIzWUE0MWxzc0g0WjZuNnNCZHV2WE90ZkRWVmRKM1E?oc=5",
+   "title": "El Óbila se mide a un Iruki Take lanzado hacia el playoff",
+   "body": ""
+  },
+  {
+   "date": "2026-12-07",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWxpTEo4OEx0ODREaU9SenhHZUowNWYyTUR6MVNQZUhPV1lBNUVDZWt1ZVQ3NlYwWWRpMG5nemNlNkhLS2puVWFBLU9ZZzRLMXVqbk9CUUduNVFmMFNKMXNFazVoR0FCdUZteDJlSjJ1U25ZNHNMZ3RYekpsSFpEUHJ6NHFqVFNBS0xMSmk4djdUcE9OQ1pCYVJDdEFxUklnT1dxcldyQ3ItMU1QRVhseXNXYzZwSm85enZHWm53?oc=5",
+   "title": "Por debajo de los 80 puntos, sin opciones para el Hotel 4Postes",
+   "body": ""
+  },
+  {
+   "date": "2026-12-06",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWljSnZLVF9WVWtxNkllb1BoZDBkTjhTR3Ixb1Zwa0hscENXSWdULXJnRGFzdl9YeVJnUTN5YXVaYjlEdHZpVzIxNXVDenpVMHh3VUZpbFpPMXA3WHllOEJZMWMtdzlKYWN1REtmNk5jSW5kYW5oay10bnk2Y0hhTVJ6aEl1akJtZC1UQ3ZaaGVDeFoxMjRnbE5mdldVUHBhdENoOGo0RzA5RUJxckprRGRmM3dIWGZqUGJybm0yWC16eExyX2FCYmFrLVhhUQ?oc=5",
+   "title": "El Hotel 4Postes se trae una dura derrota de Zarautz",
+   "body": ""
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UTN2TmNlbEdpX3AzVlpQb1N5SG1FZlZFN29BMDdTSW5PSlFDcUYwU3hPWmhsSmxmV0NKVFA5LUhHZDRaakxuVjVCMDNjNnJneUJ0UE1GVW1CN2NmbllHVw?oc=5",
+   "title": "El Óbila recupera el vuelo",
+   "body": ""
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLUFqWGVxM0t3YXpBaWJRYTc0YlJZN2ozQU5RalNaNnhudkRFUlZ1dzNXTFNzSlZkdUIwWElyWGRScHdOTkhfRnBwY1pud2JFWGR4eTZYcm15ZVBJdWhXVEtYdVZmS3EyS3hJbEV6Ynh3OVRKV2NEcjAtd0tqSFJ1V1JPb3JBbEhXZEFudzU5Z253d01mdE9vT0JfU1dHaEJWM1Y5bThKeDB0ZHMxNzNsUFRMbm5GWm9aSGwwWmE2WVR1STBYa0x5ZU5wbG1nVVBYQkE?oc=5",
+   "title": "La Flecha, nueva ocasión en el CUM para el Hotel 4Postes",
+   "body": ""
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX29rWHZMaWRybEZOc1F6RER4RTBYa3FkbXp5dXV4amdydGlTXzA2bThwaWJzZ2RyMnlKR0J3MG1ZS25mQVhaS29JSzUwNEZnb0JxNFRDTU1McVU5RXJ3aUI2Y0w2VXhDRnViU2ZXV2VGTmowM2lXMEJyclBjZmdoTlBWS1paSWs0Y0FEUlp3bkRQdXcxZXV6SC1sbld0Rnp3OXVqUmd0cVVZVjFnaVliQQ?oc=5",
+   "title": "La Flecha llega al CUM Carlos Sastre y en el Óbila no hay margen para nuevas sorpresas",
+   "body": ""
+  },
+  {
+   "date": "2026-11-22",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWdBa1FmeFBEc2pRWFFjb2xFd3pLbDVjQjJTRk5QUGpPZmFKSkMxX2huNjFPdm9VODVtRi1RY09NWmV1cHNHZ2FHVWdQR2VvTzZGNGFybTI4Nk9nNUZwX001bVpGVlhHOFFydlI2Q29PSGpKNDNVVHRWTm5SZHl2ZzMtSzd5TmVDXzdXYVB4WFJRWnlXbk9DRHd2bl95bnk1RHV5aUxCMllBT19Y?oc=5",
+   "title": "El Óbila cae ante el Tabirako Baqué (74-80) tras ir por delante a 3 minutos del final",
+   "body": ""
+  },
+  {
+   "date": "2026-11-20",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWI2S1hmZTBiRWxXd2R1dE9lRUFVWHEyMUhBWU16clEzMG8yN2Fld2VnU01jNHo2bzA1UnR4RVMteXR2aXU0YVR6aTlQaEN2N3ZZWjI2MWxucGJlMC05VWgyRjZjVW1MOW53ZW02dTh1ck5XMTJJbjhSb2l5SUdLS3lhcS1yVzlwSHd1RWxta1c2Ni1CdkJqTm5NYkExSzRSS0pNVGZpNGh6X2V6WGJDYUdEVnRnZw?oc=5",
+   "title": "El Óbila persigue su tercera victoria seguida ante un Tabirako Baqué tocado pero peligroso",
+   "body": ""
+  },
+  {
+   "date": "2026-11-16",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONEEyRmhFQkR1T0lseVNiMUxRN0d5bWtBQ3hleDItZ18wWk5lMUFPX0ZVRFN1a2lFT2RGeE9kYXpYV1AwX0RKNXQ5RkNtLW1SRzJHaWhFc2dvRnM1SVNYS3NvbWpSbkdES2tIUkVOajBvV1JNZ1lCdXJITFF4VERaNEN2aHFVN2NJQ1pmeGk4MnJBQjZzdjJTX2ZCN2VqTk5sd29qUVEwVlBzemx3c3dBTXc1WnFsc1U?oc=5",
+   "title": "El Hotel 4Postes 'aprende' cómo ganar",
+   "body": ""
+  },
+  {
+   "date": "2026-11-15",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2wzRUNIVEtkVHlIUFFFbktWeDd6cHJQYm1Rbm1YQ2xpa0t3TFR4aUFGQ1Z5MGZrWXg1d2l4SV9jOFhfRzJ5OWhSQW5PU1k4SDZFV1pGaFpKQ2JGUVFfUUI5bzJFcDFiMy0wVlY2RTRTTVk3Y3FsS3Q4TWhqNGdoLUJZUWl1TU54aXBxOXJjNXF3azZFb2M0dnVHQUp4VHdWcXpTdHhMbnlia2IxSndLY21ySTdmU0U1RDNr?oc=5",
+   "title": "El Óbila voltea en el último cuarto y se lleva en Bezana su primera victoria a domicilio (93-99)",
+   "body": ""
+  },
+  {
+   "date": "2026-11-14",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcURuMnJNSzBjM3ZoNUJobTBKdlRlaHJLcGJDZk94bmlnZVZoQ3gwajd4WE9lclg1VGVzMG52dFBnVDNWQXJ4UGIzZHVLM0hzMmpXSG9ZSENLYi02Z1FUSXkyeDhPb3Bzc0ZGaEljNnZRUkMyeVlhc25XbWJBWWlSekxMVWktR3BaZXJSWGZSU1J0MzZINExhTGlORWltYWNLR0Rod3ZveS1iSVNGdWx3Zk04MGVWWk5FMUhN?oc=5",
+   "title": "El Hotel 4Postes, también fuera de casa",
+   "body": ""
+  },
+  {
+   "date": "2026-11-13",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHQ2U25LU0hEdmVEcDJIcmZCZTRZZWFqQk8wQUFQU0p5Wklyejh2Q3Jjd19RQ1A1SmwxMThWNDV1RWRGMU83V0NidjRKNkN2VW51V2g0XzAxMHFRd2liRnlZY1JNeXRnY1F5N204Z21jUVFsaFgyaHF0ZlR5RlR0NVg2YW5FZmtkYVpNNFhURzJ3ZG1BTzBMcXpJRTJHNFNER1hGb3BVT1FIdGlZenJYVnY4dG5HaDAxWWVFQ01WUC05ZWpuYWEyUTZTUXNrRnpuUHhGcWpKN2g?oc=5",
+   "title": "El Hotel 4Postes, con ambición y ganas ante el Lisdata Bezana",
+   "body": ""
+  },
+  {
+   "date": "2026-11-13",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSThBSElncjJNT3dVZDRmcjZIOW1mTzJHd25rbm5rTWxSWENkTTlkNkZLVVhoclJxRDdBaTZiZ0hnRFRBUkw0TlhIVjA0STlHRDNrdXk3bHBEaU9RczNSeGdTVXNXeDRSQ2VpbElsQUNJd21LRGFFY2xVblNtdjlSdlBZaUJzRkI5azBnN256SEpETzRmRjcxWHJFNzV3b2lWRk5TMHJBc1gtZVFycVVsVmRHUFdDWlM5U1RuQg?oc=5",
+   "title": "El Óbila, a romper la maldición y lograr su primera victoria a domicilio en la cancha del Bezana",
+   "body": ""
+  },
+  {
+   "date": "2026-11-08",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGpIUGdzczNmd0hSYzAtbkdBWDB0Y1B3RERJWW9uZHRCVHNTQm16Y000SEtqYldGeGRfZVUwVEFHMzQyWVRKeUR3Z29sVWlySGpFQlFBVmZ5YXNGcEU0RjNSbFI1MHhCa0VRMnVjNkZXQXc2V3ZHQ0plWEY4NWxvSzJrTldHOThYMnFmRnBLNk5wcUFqZ1dYalBRa2lUdFZHM0Fz?oc=5",
+   "title": "Segunda para el Hotel 4Postes Ávila Auténtica El Bulevar",
+   "body": ""
+  },
+  {
+   "date": "2026-11-04",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbURnbzhEbm05NV9ZaTJqckc3SldkcFk4dENLb05rZUNRYjZtTWZyYnEyVUQtVjJkeTIyWE41MmcwNElkV0ZUUkRrNVRIbG8tbnhMdldTU3FoNi0wN1hTQk5YTkxGMmcwbVBQb2NYd0VGT2oyc2Z6VGlXR0gxQjFuZm9LTDI2OEZJNWwyRFlXTDh6d3BSQ3dPaW1JX1JSdnkxd295TlNXM0hudU4wZGxn?oc=5",
+   "title": "El Hotel 4Postes no reacciona",
+   "body": ""
+  },
+  {
+   "date": "2026-10-31",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1Y3WTFfbUNXM2ZKOHM4RlFVZmVvazl5S1loUGd6NWdXcS1JY0tRcVc5SlkyMEQwQ2xrUVIxZmNnU2FYTURYcGFfVWVCMC1Pa3JaZHI3UVllT25JRjBmWS14TS1JVDJDSktUb3d4TnJPU184VEJJWWxfNmNRRHpUX3dNcXotbEhKamx1TEFHVlhuVks1YXcxY1NOOU1RM1dnSUc3OXhhTmlvNTBJU3NpUzFrdGN2ZnZtekVYdDN2Z0RTeVhxWDJqZDVJai10UQ?oc=5",
+   "title": "El Hotel 4Postes se queda cerca en un ajustado final",
+   "body": ""
+  },
+  {
+   "date": "2026-10-26",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTFEYzVJYXhJX3g0dVpMN0d3SmNjTnJqSWdlem9Sb0Z6NEdWZ2szbGZ5RXdkZjdjV3NPTHNxRGZsb3J0bHNrY3I5RTVjeWtXRW5ZNkkzV3JTTTc0MlhlNnFRVUwwTmEyLUNkRkJBLTBoVDhYSVVWa3dDZ001M2VDWGYzd2NFeTIzV2haX0NWcVAwNkxpVm1DMElnUHhCQ1d5NDhodWdhQWNYQQ?oc=5",
+   "title": "Un vendaval cántabro sacude el Carlos Sastre y hunde al Óbila en zona de descenso",
+   "body": ""
+  },
+  {
+   "date": "2026-10-24",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFA0MDdnMmt0LXgwRGNvSmZ2NWpSVjZDVmlWTTVCaEk2ZElDbF9Neng5V3JsU2xGdnFTY3lNVmZXcGtkenhWa0xoc296VndrQnFtcFFHQXBxc01BOHZKbjBDQlBpdjNIYVZZOVZCUjBUOHhxcnNtdkQtRndrVjYxRE4zaXYydnNNb01XTVEtWEIxUjFmclJiZ1ZyZXJwaWlWc1F4UFJ0MGZVUnhNcDJiMTBJSWdYYlJYTHprT1Jkaw?oc=5",
+   "title": "Al Hotel 4Postes le falto un 'poco' de todo",
+   "body": ""
+  },
+  {
+   "date": "2026-10-24",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnJUTldqT3haN1hrb3hRcE02bjhYdmN0c21YR053dC1kckYxX3NrOGowQkZ0OTV3ODBGMkhkWEV2YVFtYnA1MmQzcXI5dUJLck81OEJpRU5YOXM4VmtLMV9XTXhwUi0xQTB3Y0loREhiNG1DcW8yQ3J4V2JJcU0wTHBINjNJOTY0emJSZy05RDVKcl9qSFg1bXM5bnJqZnpxbjV1YmppakRHZw?oc=5",
+   "title": "El Óbila recibe al invicto Solares en busca de su segundo triunfo de la temporada",
+   "body": ""
+  },
+  {
+   "date": "2026-10-23",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbS1ibWNmMm5HS3pZSmluRUNfZ2JRQWRFTUYyM0E0eG9QM3VvVVZMeEpmWUVxVG9YUm43N3dITkhBN0RmT28tNlZZNlJ2ZDZQdC1hMklXQlo2R1lWdDgzbllSVkpDQ2IweUJyRXJEWjhSMV9HVWlIeUdtbDBuNmd3Y0MzTFBkNllwbkdOOElCUGdRR3B6R19ZZmIwRUc2aElTcDVxem5HLXVnU3IySlRPX3ZDWnVXMTd5VFJaOW11VXExaUhCTjNtNFZhTU5icEJ0bWJtSw?oc=5",
+   "title": "El factor CUM Carlos Sastre, un plus para el Hotel 4Postes",
+   "body": ""
+  },
+  {
+   "date": "2026-10-17",
+   "src": "Tribuna de Ávila.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEFnRTVYblAzSlpKUUh2NXRvXzNaLXNCWndDQkdnZmtyaDdtU1RPLUNhRWlCSzVPWDE2M1o4N0tqRTNyQ19nSjlxZkx6aDg0Tndhb2dmQU5OR3FXZXJoLXRCTmpaSm5pdjRQM1RXR0J3Z2wxSG92aHZrUE5BYXNZaDlqSVdKUDVkMFVKN0VFV1dhSDVxMU1iNWQzZTg2aGExXzZMQ3dIb2E?oc=5",
+   "title": "El Zornotza lleva la voz cantante ante un Óbila sin opciones",
+   "body": ""
+  },
+  {
+   "date": "2026-10-11",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYndYLTY4NHVnLTRhRl8zN01neEtBS2E1V1RSSzZIazZGVHZ5ZUU2OVdzNUNNOVdWdk83QnI1bnVfLXhrWEhmZzdUdXIwaXM3LWZkbkxrSGhUZWxYcHBOaXhNYkY2VjV4N3loaHcwOEZYNEVGWURIR2EyWHpmeGx4OFpJWjZVOGttNFZfdTdJS1BlS0ppT0E3Yw?oc=5",
+   "title": "El Óbila resurge en el último cuarto y conquista su primera victoria",
+   "body": ""
+  },
+  {
+   "date": "2026-10-04",
+   "src": "Deportes Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnczbno3NDhjVW5mSER0OHFZc2dxcUc3THR0cmE2WjBtT3JKZzlBVHFuRmt4M0R5c25iak1aV201OU52LWhlT2gzNmdZbDNIOHJ4WU1LMjF0cWpxcElUaHpWVjRZQW1qb280bU44U2NYQmM5UkpaeHp2SFpzRDJzalJKaW56cVU4Q2RJWmlVVFpBV1FEbWxNcmpHQ0RzQ1dZaEVZLUg0VVI?oc=5",
+   "title": "El Óbila tropieza en su debut liguero: Cantbasket 04 se impone 96-78 en Santander",
+   "body": ""
+  },
+  {
+   "date": "2026-10-03",
+   "src": "Diario de Ávila",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTllBMWk4UmZGNEpzcDhEYVVOS2taNlE3MkxjWkhEc2J3ejYzTEJVUFdqWGhjSG4zc2dxekYtb1NzbDZCNWxKd2N2b3JMcGZ0bEdTajJUaVFCdTF2NGxlRVJEdVBKbGVfNktLYkRvajZfRERuU0hkdlotaFptMjNXeGVZYVBmdWZmSUhTekxIRTY4ME1reEptaVNtV2x1WVF5NEJJM0pqanFfdnFSa042NV9VQVVGMXQ0NHR0MnpVMUliNGs?oc=5",
+   "title": "Mucho Cantbasket para el nuevo Hotel 4Postes",
+   "body": ""
+  }
+ ],
+ "feb_updated": "2026-12-30T23:26:50Z",
+ "cantera_updated": "2026-12-30T23:26:56Z",
  "conoce": []
 }
